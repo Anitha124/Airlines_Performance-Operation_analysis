@@ -103,4 +103,4 @@ The project strengthened our practical knowledge of data analytics, data modelin
 
 **Developed as part of our Data Analytics learning journey.**
 
-⭐ If you find this project interesting, feel free to explore the repository!
+ If you find this project interesting, feel free to explore the repository!
